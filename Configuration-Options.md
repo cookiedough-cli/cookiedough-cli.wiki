@@ -6,7 +6,7 @@
 
 `path.allow_cwd_out` - determines whether or not the process is allowed to write to the `.` base directory of the process.
 
-`path.custom_flavors` - array of strings containing the custom flavor definitions for the local process.
+`path.custom_flavors` - array of strings containing the local/remote paths to custom flavor definitions.
 
 `path.out` - directory to write project to
 
