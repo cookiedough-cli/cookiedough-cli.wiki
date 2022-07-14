@@ -2,6 +2,8 @@
 
 ## [`Default Config`](https://github.com/cookiedough-cli/cookiedough-cli/blob/main/.env/.defaults.json)
 
+### `path` options
+
 `path.allow_cwd_out` - determines whether or not the process is allowed to write to the `.` base directory of the process.
 
 `path.custom_flavors` - array of strings containing the custom flavor definitions for the local process.
@@ -9,6 +11,8 @@
 `path.out` - directory to write project to
 
 `path.parent_config` - config from which to extend settings
+
+### `process` options
 
 `process.add_files_from` - local path to clone file tree from after writing a given flavor project, it can be used to override or add files from the base generation.
 
@@ -26,9 +30,13 @@
 
 `process.shell_prefix` - any shell commands run can be prefixed with this option
 
+### `log` options
+
 `log.level` - log level
 
 `log.path` - path to write tmp files to
+
+### `repository` options
 
 `repository.init` - initialize local repository in output directory
 
