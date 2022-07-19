@@ -15,33 +15,34 @@ What this means is that global crumbs will be overridden by workspace ones, whic
 ## [`Default Crumbs`](https://github.com/cookiedough-cli/cookiedough-cli/blob/main/.env/.defaults.json)
 
 ### `path` options
-Key | Description |
-----|--------|
-`path.allow_cwd_out` | determines whether or not the process is allowed to write to the `.` base directory of the process.|
-`path.custom_flavors` | array of strings containing the local/remote paths to custom flavor definitions. |
-`path.out` | directory to write project to |
-`path.parent_config` | config from which to extend settings |
+Key | Description | Default Value |
+----|--------|--------|
+`path.allow_cwd_out` | determines whether or not the process is allowed to write to the `.` base directory of the process.| true
+`path.custom_flavors` | array of strings containing the local/remote paths to custom flavor definitions. | null
+`path.out` | directory to write project to | '.'
+`path.parent_config` | config from which to extend settings | null
 
 ### `process` options
-Key | Description |
-----|--------|
-`process.add_files_from` | local path to clone file tree from after writing a given flavor project, it can be used to override or add files from the base generation.|
-`process.always_use_prompt`| prompts for options which are already defined from a resolved local config |
-`process.default_flavor` | if `always_use_prompt` is false, this will take a default flavor used to skip the initial configuration menu into the next prompt menu for that flavor presets. |
-`process.detached` | run the process detached from the terminal that it was called from. |
-`process.disable_color` | run without using ansi color escapes |
-`process.dry` | run without output, just print the would-be output |
-`process.overwrite_existing_out` | if `true`, allows the process to overwrite any directory files that were in the `out` dir |
-`process.shell_prefix` | any shell commands run can be prefixed with this option |
+Key | Description | Default Value |
+----|--------|--------|
+`process.add_files_from` | local path to clone file tree from after writing a given flavor project, it can be used to override or add files from the base generation.| null
+`process.always_use_prompt`| prompts for options which are already defined from a resolved local config | true
+`process.default_flavor` | if `always_use_prompt` is false, this will take a default flavor used to skip the initial configuration menu into the next prompt menu for that flavor presets. | null
+`process.detached` | run the process detached from the terminal that it was called from. | false
+`process.disable_color` | run without using ansi color escapes | false
+`process.dry` | run without output, just print the would-be output | false
+`process.overwrite_existing_out` | if `true`, allows the process to overwrite any directory files that were in the `out` dir | false
+`process.shell_prefix` | any shell commands run can be prefixed with this option | null
 
 ### `log` options
-Key | Description |
-----|--------|
-`log.level` | log level 
-`log.path` | path to write tmp files to
+Key | Description | Default Value |
+----|--------|--------|
+`log.level` | log level | 'base'
+`log.path` | path to write tmp files to | '.cookielog'
+`log.write_logs` | boolean controlling fs logger | false
 
 ### `repository` options
-Key | Description |
-----|--------|
-`repository.init` | initialize local repository in output directory
-`repository.template_url` | url to a json file that defines the repo template structure to clone 
+Key | Description | Default Value |
+----|--------|--------|
+`repository.init` | initialize local repository in output directory | false
+`repository.template_url` | url to a json file that defines the repo template structure to clone | null
