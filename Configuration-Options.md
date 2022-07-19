@@ -32,5 +32,4 @@ Key | Description |
 Key | Description |
 ----|--------|
 `repository.init` | initialize local repository in output directory
-
 `repository.template_url` | url to a json file that defines the repo template structure to clone 
