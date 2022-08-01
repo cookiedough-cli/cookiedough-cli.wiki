@@ -2,7 +2,7 @@
 
 ## Configuration Files
 
-You can configure a `crumb.json` file in the directory you wish to run cookiedough to define workspace "crumbs" (settings), or define a `.cookiedough` file in your home directory to set global "crumbs". You can also define inline options that map roughly to the JSON options, which are defined [here](https://github.com/cookiedough-cli/cookiedough-cli/blob/main/packages/cookiedough-types/src/crumbs.ts#L19)
+You can configure a `cookiedough.json` file in the directory you wish to run cookiedough to define workspace "crumbs" (settings), or define a `.cookiedough` file in your home directory to set global "crumbs". You can also define inline options that map roughly to the JSON options, which are defined [here](https://github.com/cookiedough-cli/cookiedough-cli/blob/main/packages/cookiedough-types/src/crumbs.ts#L19)
 
 The priority for crumb resolution / merging will be the following order:
 
